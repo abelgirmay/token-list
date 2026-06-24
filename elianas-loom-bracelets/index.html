@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliana's Loom Bracelets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <span class="logo">🌈 Eliana's Loom Bracelets</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-stripe stripe-left" aria-hidden="true"></div>
+  <div class="hero-stripe stripe-right" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Eliana's</p>
+    <h1>Loom Bracelets</h1>
+    <p class="tagline">Custom &middot; On-the-Spot Ready &middot; VIP Packages &middot; Party Favors and more!</p>
+    <a class="btn-primary" href="tel:2023459581">📞 Call (202) 345-9581</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About the Business</h2>
+  <p>
+    Hi! I'm Eliana, and I make colorful loom bracelets for everyone! I love picking out
+    fun color combos and making each bracelet special. Whether you want something just
+    for yourself or a bunch for your whole party, I've got you covered.
+  </p>
+</section>
+
+<section id="services" class="section alt">
+  <h2>What I Offer</h2>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-emoji">🎨</div>
+      <h3>Custom Designs</h3>
+      <p>Pick your own colors and patterns &mdash; every bracelet is made just for you.</p>
+    </div>
+    <div class="card">
+      <div class="card-emoji">⚡</div>
+      <h3>On-the-Spot Ready</h3>
+      <p>Need one right now? I can make bracelets while you wait!</p>
+    </div>
+    <div class="card">
+      <div class="card-emoji">👑</div>
+      <h3>VIP Packages</h3>
+      <p>Extra special bundles with more bracelets and bonus colors.</p>
+    </div>
+    <div class="card">
+      <div class="card-emoji">🎉</div>
+      <h3>Party Favors</h3>
+      <p>Bracelets for the whole party &mdash; perfect take-home gifts for guests.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="images/flyer.png" alt="Eliana's Loom Bracelets flyer with a photo of handmade colorful bracelets" class="flyer-img">
+    <div class="swatch-wrap" aria-hidden="true">
+      <div class="swatch s1"></div>
+      <div class="swatch s2"></div>
+      <div class="swatch s3"></div>
+      <div class="swatch s4"></div>
+      <div class="swatch s5"></div>
+      <div class="swatch s6"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section alt contact">
+  <h2>Order Yours!</h2>
+  <p>Call or text to order custom bracelets, ask about VIP packages, or book party favors.</p>
+  <a class="btn-primary" href="tel:2023459581">📞 (202) 345-9581</a>
+</section>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Eliana's Loom Bracelets</p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
