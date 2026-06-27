@@ -94,6 +94,21 @@ nav a:hover { text-decoration: underline; }
   font-weight: 600;
 }
 
+.worldcup-banner {
+  display: inline-block;
+  background: white;
+  color: var(--pink-dark);
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  margin-bottom: 16px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.worldcup-banner:hover { text-decoration: underline; }
+
 .btn-primary {
   display: inline-block;
   background: var(--yellow);
@@ -185,6 +200,38 @@ nav a:hover { text-decoration: underline; }
 }
 
 .card p { font-size: 0.95rem; }
+
+.worldcup-section {
+  background: linear-gradient(180deg, #fff 0%, #eef3fb 100%);
+}
+
+.usa-swatch-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 30px 0;
+}
+
+.usa-swatch {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.usa-swatch.red { background: #b22234; }
+.usa-swatch.white { background: #ffffff; border: 2px solid #ddd; }
+.usa-swatch.blue { background: #3c3b6e; }
+
+.usa-swatch.star {
+  background: #3c3b6e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
 
 .gallery-grid {
   display: flex;
